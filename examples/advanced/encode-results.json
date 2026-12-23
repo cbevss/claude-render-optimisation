@@ -1,0 +1,93 @@
+{
+  "threads": 4,
+  "results": [
+    {
+      "encoder": "libx264",
+      "preset": "ultrafast",
+      "crf": 18,
+      "seconds": 0.263,
+      "bytes": 686252,
+      "ssim": 0.995192
+    },
+    {
+      "encoder": "libx264",
+      "preset": "veryfast",
+      "crf": 18,
+      "seconds": 0.44,
+      "bytes": 332231,
+      "ssim": 0.995408
+    },
+    {
+      "encoder": "libx264",
+      "preset": "medium",
+      "crf": 18,
+      "seconds": 0.958,
+      "bytes": 388639,
+      "ssim": 0.995438
+    },
+    {
+      "encoder": "libx264",
+      "preset": "slow",
+      "crf": 18,
+      "seconds": 1.221,
+      "bytes": 346754,
+      "ssim": 0.99548
+    },
+    {
+      "encoder": "libx264",
+      "preset": "veryslow",
+      "crf": 18,
+      "seconds": 3.046,
+      "bytes": 328515,
+      "ssim": 0.995548
+    },
+    {
+      "encoder": "libx265",
+      "preset": "ultrafast",
+      "crf": 20,
+      "seconds": 0.406,
+      "bytes": 110621,
+      "ssim": 0.993911
+    },
+    {
+      "encoder": "libx265",
+      "preset": "fast",
+      "crf": 20,
+      "seconds": 0.684,
+      "bytes": 160060,
+      "ssim": 0.995045
+    },
+    {
+      "encoder": "libx265",
+      "preset": "medium",
+      "crf": 20,
+      "seconds": 0.759,
+      "bytes": 146589,
+      "ssim": 0.995031
+    },
+    {
+      "encoder": "libsvtav1",
+      "preset": "10",
+      "crf": 30,
+      "seconds": 0.359,
+      "bytes": 101824,
+      "ssim": 0.99388
+    },
+    {
+      "encoder": "libsvtav1",
+      "preset": "8",
+      "crf": 30,
+      "seconds": 0.484,
+      "bytes": 93827,
+      "ssim": 0.994673
+    },
+    {
+      "encoder": "libsvtav1",
+      "preset": "4",
+      "crf": 30,
+      "seconds": 0.876,
+      "bytes": 81454,
+      "ssim": 0.995192
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{"event": "frame", "frame": 4, "seconds": 3.9101, "first_in_process": true, "warmup": true, "bytes": 152644, "pid": 6024, "time": 1797968348.7, "before_sampling_seconds": 0.0073}
+{"event": "frame", "frame": 4, "seconds": 2.9522, "first_in_process": false, "warmup": false, "bytes": 152644, "pid": 6024, "time": 1797968351.6, "before_sampling_seconds": 0.0012}
+{"event": "frame", "frame": 10, "seconds": 3.796, "first_in_process": false, "warmup": false, "bytes": 152934, "pid": 6024, "time": 1797968355.4, "before_sampling_seconds": 0.0011}
+{"event": "frame", "frame": 16, "seconds": 3.511, "first_in_process": false, "warmup": false, "bytes": 154444, "pid": 6024, "time": 1797968359.0, "before_sampling_seconds": 0.0014}
+{"event": "frame", "frame": 22, "seconds": 3.8398, "first_in_process": false, "warmup": false, "bytes": 156235, "pid": 6024, "time": 1797968362.8, "before_sampling_seconds": 0.001}
+{"event": "frame", "frame": 28, "seconds": 4.8376, "first_in_process": false, "warmup": false, "bytes": 157365, "pid": 6024, "time": 1797968367.7, "before_sampling_seconds": 0.003}
+{"event": "frame", "frame": 34, "seconds": 4.0437, "first_in_process": false, "warmup": false, "bytes": 157629, "pid": 6024, "time": 1797968371.7, "before_sampling_seconds": 0.001}
+{"event": "frame", "frame": 40, "seconds": 4.9401, "first_in_process": false, "warmup": false, "bytes": 158742, "pid": 6024, "time": 1797968376.6, "before_sampling_seconds": 0.0014}
+{"event": "frame", "frame": 46, "seconds": 4.8886, "first_in_process": false, "warmup": false, "bytes": 156016, "pid": 6024, "time": 1797968381.5, "before_sampling_seconds": 0.0008}
+{"event": "session", "pid": 6024, "rendered": 8, "script_seconds": 36.7793, "time": 1797968381.5}

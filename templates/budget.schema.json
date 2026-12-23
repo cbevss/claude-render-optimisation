@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Render budget worksheet read by scripts/budget.py",
+  "type": "object",
+  "required": ["days_until_delivery", "render_hours_per_day", "machines", "shots"],
+  "properties": {
+    "job": {"type": "string"},
+    "days_until_delivery": {"type": "number", "exclusiveMinimum": 0},
+    "render_hours_per_day": {"type": "number", "exclusiveMinimum": 0, "maximum": 24},
+    "machines": {"type": "integer", "minimum": 1},
+    "reserve_fraction": {"type": "number", "minimum": 0, "exclusiveMaximum": 1},
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "frames", "seconds_per_frame"],
+        "properties": {
+          "name": {"type": "string"},
+          "frames": {"type": "integer", "minimum": 1},
+          "seconds_per_frame": {"type": "number", "exclusiveMinimum": 0},
+          "full_renders": {"type": "number", "exclusiveMinimum": 0},
+          "encode_seconds": {"type": "number", "minimum": 0},
+          "measured": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

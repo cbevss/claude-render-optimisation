@@ -1,0 +1,49 @@
+{
+  "remotion": "4.0.551",
+  "frames": 120,
+  "size": "640x360",
+  "rows": [
+    {
+      "composition": "EndCard",
+      "image": "jpeg",
+      "preset": "medium",
+      "concurrency": 1,
+      "seconds": 6.53
+    },
+    {
+      "composition": "EndCard",
+      "image": "jpeg",
+      "preset": "medium",
+      "concurrency": 2,
+      "seconds": 11.21
+    },
+    {
+      "composition": "EndCard",
+      "image": "png",
+      "preset": "medium",
+      "concurrency": 1,
+      "seconds": 7.78
+    },
+    {
+      "composition": "EndCard",
+      "image": "jpeg",
+      "preset": "veryfast",
+      "concurrency": 1,
+      "seconds": 6.43
+    },
+    {
+      "composition": "Computed",
+      "image": "jpeg",
+      "preset": "medium",
+      "concurrency": 1,
+      "seconds": 14.54
+    },
+    {
+      "composition": "Computed",
+      "image": "jpeg",
+      "preset": "medium",
+      "concurrency": 2,
+      "seconds": 11.98
+    }
+  ]
+}

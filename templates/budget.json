@@ -1,0 +1,13 @@
+{
+  "job": "Fictional 30 second kettle advert, 25 fps, 1920x1080",
+  "days_until_delivery": 4,
+  "render_hours_per_day": 14,
+  "machines": 1,
+  "reserve_fraction": 0.3,
+  "shots": [
+    {"name": "010 hero turntable", "frames": 150, "seconds_per_frame": 210, "full_renders": 2.5, "encode_seconds": 60, "measured": true},
+    {"name": "020 steam close-up", "frames": 100, "seconds_per_frame": 540, "full_renders": 3, "encode_seconds": 45},
+    {"name": "030 kitchen wide", "frames": 200, "seconds_per_frame": 160, "full_renders": 2, "encode_seconds": 80},
+    {"name": "040 logo end card", "frames": 75, "seconds_per_frame": 25, "full_renders": 3, "encode_seconds": 30}
+  ]
+}
